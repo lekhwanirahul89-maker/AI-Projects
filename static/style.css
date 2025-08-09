@@ -1,0 +1,13 @@
+body {
+    font-family: sans-serif;
+    margin: 2em;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+textarea {
+    width: 100%;
+}

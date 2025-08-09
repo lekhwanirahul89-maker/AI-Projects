@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VBA Code Generator</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>VBA Code Generator</h1>
+        <form action="/generate" method="post">
+            <label for="prompt">Enter your prompt:</label>
+            <textarea name="prompt" id="prompt" rows="10" cols="50"></textarea>
+            <br>
+            <input type="submit" value="Generate Code">
+        </form>
+        {% if vba_code %}
+        <div id="result">
+            <h2>Generated VBA Code:</h2>
+            <pre><code>{{ vba_code|safe }}</code></pre>
+        </div>
+        {% endif %}
+    </div>
+</body>
+</html>
